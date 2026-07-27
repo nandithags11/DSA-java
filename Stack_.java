@@ -57,7 +57,7 @@ class Stack_info{
 }
 
 
-public class Stack {
+public class Stack_ {
 	public static void main(String[] args) {
 		Stack_info s1 = new Stack_info(5); //5 is the size we pass in constructor
 		s1.push(0);
